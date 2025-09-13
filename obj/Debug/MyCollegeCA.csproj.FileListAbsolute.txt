@@ -1,0 +1,16 @@
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\bin\Debug\MyCollegeCA.exe.config
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\bin\Debug\MyCollegeCA.exe
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\bin\Debug\MyCollegeCA.pdb
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\obj\Debug\MyCollegeCA.csproj.AssemblyReference.cache
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\obj\Debug\MyCollegeCA.Form1.resources
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\obj\Debug\MyCollegeCA.Properties.Resources.resources
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\obj\Debug\MyCollegeCA.csproj.GenerateResource.cache
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\obj\Debug\MyCollegeCA.csproj.CoreCompileInputs.cache
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\obj\Debug\MyCollegeCA.exe
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\obj\Debug\MyCollegeCA.pdb
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\obj\Debug\MyCollegeCA.Option.resources
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\obj\Debug\MyCollegeCA.Student.resources
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\bin\Debug\College.mdf
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\bin\Debug\College_log.ldf
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\obj\Debug\MyCollegeCA.Lecturer.resources
+C:\Users\cheny\Desktop\ProgramFun\MyCollegeCA\MyCollegeCA\obj\Debug\MyCollegeCA.View.resources
